@@ -2,7 +2,7 @@
 
 ### HACKCLUBBER
 
-`18` `INDIA`
+`18`
 
 ---
 
