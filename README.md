@@ -2,14 +2,12 @@
 
 ### HACKCLUBBER
 
-`18`
-
 ## My Website
 - [https://www.shish.live](https://www.shish.live)
 
 ---
 
-[ GITHUB ](https://github.com/C0nfu5ing-5pring) / [ LINKEDIN ](https://www.linkedin.com/in/shish-frutwala) / [ EMAIL ](mailto:shishfruitwala29@gmail.com) /
+[ EMAIL ](mailto:shishfruitwala29@gmail.com)
 
 ---
 
@@ -51,12 +49,12 @@
 
 ## SELECTED WORK
 
-I LIKE BUILDING THINGS THAT SOLVE ACTUAL PROBLEMS.
+→ [SOLVE IT](https://github.com/C0nfu5ing-5pring)  
+Find and share previous year question papers for competitive examinations
 
 → [SARAL RATES](https://github.com/C0nfu5ing-5pring)  
 Agricultural market prices for farmers and traders
 
-→ [SOLVE IT](https://github.com/C0nfu5ing-5pring)  
-Find and share previous year question papers for competitive examinations
+
 
 ---
