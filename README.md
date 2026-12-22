@@ -4,11 +4,12 @@
 
 `18`
 
+## My Website
+- [https://www.shish.live](https://www.shish.live)
+
 ---
 
-> I BUILD WEBSITES, GAMES AND SOMETIMES JUST WEIRD CAD DESIGNS THAT I AM AFRAID OF PRINTING ON MY 3D PRINTER
-
-[ GITHUB ](https://github.com/C0nfu5ing-5pring) / [ LINKEDIN ](https://www.linkedin.com/in/shish-frutwala) / [ EMAIL ](mailto:shishfruitwala29@gmail.com)
+[ GITHUB ](https://github.com/C0nfu5ing-5pring) / [ LINKEDIN ](https://www.linkedin.com/in/shish-frutwala) / [ EMAIL ](mailto:shishfruitwala29@gmail.com) /
 
 ---
 
