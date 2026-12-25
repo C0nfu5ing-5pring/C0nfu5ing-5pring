@@ -5,7 +5,7 @@
 `18`
 
 ## My Website
-- [https://www.shish.live](https://www.shish.live)
+- [https://www.sheeesh.xyz](https://www.sheeesh.xyz)
 
 ---
 
